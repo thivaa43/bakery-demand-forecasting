@@ -25,10 +25,12 @@ def main():
     evaluate_model(model, X_test, y_test)                   # Step 4
     logger.info("Model evaluation completed")
 
-    run_inference_future_predict(MODEL_PATH, INFERENCE_INPUT_PATH, INFERENCE_OUTPUT_PATH)   # Step 5
+    run_inference_future_predict(
+        MODEL_PATH, INFERENCE_INPUT_PATH, INFERENCE_OUTPUT_PATH)   # Step 5
     logger.info("Inference completed and predictions saved")
     logger.info("Pipeline completed successfully")
 
 
 if __name__ == "__main__":
     main()
+# Main entry point for the bakery demand forecasting pipeline.

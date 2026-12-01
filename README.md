@@ -27,3 +27,4 @@ pytest
 
 ## Lab data
 `data/raw/sales.csv` holds 42 days of croissant sales (1 Mar to 11 Apr 2024) for bakery branch `B001`, product `P001`. Sales are higher on Fri, Sat and Sun. `data/inference/future_data.csv` has the next 7 days (12 to 18 Apr 2024) to predict.
+Tested by Thivaa
