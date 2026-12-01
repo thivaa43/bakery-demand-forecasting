@@ -12,3 +12,4 @@ INFERENCE_OUTPUT_PATH = "outputs/predictions.csv"
 
 TARGET_COL = "sales_qty"
 FEATURE_COLS = ["store_id", "item_id", "day_of_week", "is_weekend"]
+# Configuration settings for the bakery demand forecasting pipeline.
